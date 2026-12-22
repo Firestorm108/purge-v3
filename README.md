@@ -38,6 +38,8 @@ The main improvements this machine makes on existing ICP sterilizers is reducing
 
 <h2>QCW Buck Converter</h2>
 <img width="532" height="631" alt="Screenshot 2026-12-21 at 11 13 56 PM" src="https://github.com/user-attachments/assets/ec47ccac-3199-41cb-87d6-ac96b776c9bc" />
+
+
 ## Bill of Materials (BOM)
 
 | Item | Price | Link |
