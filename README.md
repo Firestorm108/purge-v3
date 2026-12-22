@@ -16,7 +16,7 @@ The main improvements this machine makes on existing ICP sterilizers is reducing
 
 # PCBs
 <h4>There are three custom PCBs in this build. </h4>
-<h2>Main Controller Board</h2>
+<h2>Motherboard</h2>
 <img width="2112" height="1562" alt="image" src="https://github.com/user-attachments/assets/1dc88e49-141e-4736-9865-989e87ef7e0d" />
 
 <h2>Plasma Generator / RF Generator</h2>
@@ -25,3 +25,16 @@ The main improvements this machine makes on existing ICP sterilizers is reducing
 <H2>QCW Buck Converter</H2>
 <img width="1936" height="1716" alt="image" src="https://github.com/user-attachments/assets/4aa87c01-f282-4ef0-9812-9f31928ec8ef" />
 
+# Schematics
+<h4>The schematics to each PCB</h4>
+<h2>Motherboard</h2>
+<img width="1310" height="929" alt="Screenshot 2026-12-21 at 11 13 26 PM" src="https://github.com/user-attachments/assets/f71df6a1-5592-4edd-92e8-e901369ff43f" />
+
+
+
+<h2>Plasma Generator / RF Generator</h2>
+<img width="932" height="646" alt="Screenshot 2026-12-21 at 11 13 40 PM" src="https://github.com/user-attachments/assets/36a55174-5ad7-4b33-b014-4833b4d91ad3" />
+
+
+<h2>QCW Buck Converter</h2>
+<img width="532" height="631" alt="Screenshot 2026-12-21 at 11 13 56 PM" src="https://github.com/user-attachments/assets/ec47ccac-3199-41cb-87d6-ac96b776c9bc" />
